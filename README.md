@@ -1,27 +1,17 @@
-# Awesome-Cloud-SIEM-Threat-Detection
+![Awesome Cloud SIEM & Threat Detection Banner](assets/banner.svg)
 
-## Top Cloud SIEM & Threat Detection Tools Ecosystem
+# 🚀 Awesome Cloud SIEM & Threat Detection
 
-
+## 🛡️ Top Cloud SIEM, Detection-as-Code & Threat Detection Tools Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection?style=flat-square&color=gold" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection?style=flat-square&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection?style=flat-square&color=orange" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection?style=flat-square&color=green" alt="License"/></a>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -114,7 +104,7 @@ This repository tracks the modern Cloud SIEM & Threat Detection landscape across
 
 
 
-> The global Cloud SIEM, Next-Gen SIEM, and Autonomous SOC market exceeds **$14 billion+** in 2026 and is projected to surpass **$36 billion by 2033** (**14.2%+ CAGR**), catalyzed by AI SOC analysts, OCSF normalization, and the shift from legacy on-prem SIEMs to cloud-native security data lakes. Commercial leaders (**Microsoft Sentinel**, **Google SecOps / Chronicle**, **Cisco Splunk ES**, **CrowdStrike Falcon LogScale**, **Datadog Cloud SIEM**, **Panther**, **Securonix**, **Exabeam**, **Sumo Logic**, **Hunters**) dominate enterprise SOCs, while open-source platforms (**Wazuh**, **Sigma**, **OpenSearch**, **Security Onion**, **Suricata**, **Zeek**, **Matano**) empower SecOps engineers to build sovereign, transparent detection stacks.
+> The global Cloud SIEM, Next-Gen SIEM, and Autonomous SOC market exceeds **$14 billion+** in 2026 and is projected to surpass **$36 billion by 2033** (**14.2%+ CAGR**), catalyzed by AI SOC analysts, OCSF normalization, and the shift from legacy on-prem SIEMs to cloud-native security data lakes. The sector is **moderately concentrated** at the enterprise tier—led by hyperscalers and major security vendors (**Microsoft Sentinel**, **Google SecOps / Chronicle**, **Cisco Splunk ES**, **CrowdStrike Falcon LogScale**, **Datadog Cloud SIEM**, **Panther**, **Sumo Logic**)—while remaining **moderately fragmented** across specialized Detection-as-Code, security data lake, and open-source ecosystems (**Wazuh**, **Sigma**, **OpenSearch**, **Security Onion**, **Suricata**, **Zeek**).
 
 
 
@@ -147,3 +137,52 @@ Below is a detailed comparison of commercial Cloud SIEM, UEBA, Security Data Lak
 | **[Sumo Logic Cloud SIEM](https://sumologic.com)** | **~$1.7B Acquisition Scale** (Francisco Partners private equity) | 🔵 Multi-tenant SaaS Cloud SIEM and log analytics platform automating alert triage, entity correlation, and MITRE ATT&CK threat mapping. | Sumo Logic Search Language, Rule Tuning Expressions, automated Insight clustering | **~$0.225–$0.25/credit** (Cloud Flex Credits; Enterprise Security / Suite required for Cloud SIEM) | **Permanent Free Tier**: Free plan with **1 GB/day log ingest** + **30-day Cloud SIEM Enterprise trial** |
 
 | **[Panther](https://panther.com)** | **$1.4B Valuation** ($140M+ raised, Series B unicorn) | 🐆 Cloud-native SIEM built for Detection-as-Code in Python and YAML, normalizing logs into an open Snowflake or S3 security data lake. | Python & YAML Detections, SQL Data Lake querying, OCSF schemas, Git CI/CD workflows | **$50,000/year per 1 TB/month** ingestion (AWS Marketplace 12-month contract; includes 1-year retention) | **No permanent free tier**; **14-day free trial** with pre-built Python/YAML detection packs |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Category | Description | Stars |
+|:---|:---|:---|:---|
+| **[osquery](https://github.com/osquery/osquery)** | 🖥️ Endpoint Telemetry | SQL-powered operating system instrumentation, monitoring, and analytics framework for Windows, macOS, and Linux. | [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers) |
+| **[Wazuh](https://github.com/wazuh/wazuh)** | 🛡️ Unified XDR & SIEM | Open-source security platform providing XDR, SIEM, FIM, vulnerability detection, and cloud security posture management. | [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers) |
+| **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** | 🌐 Collaborative IPS & Threat Intel | Open-source, collaborative behavior-based threat detection engine and crowdsourced IP reputation network. | [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers) |
+| **[Sigma](https://github.com/SigmaHQ/sigma)** | 📜 Detection-as-Code | Generic, open signature format and rule repository enabling portable threat detections across SIEMs. | [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers) |
+| **[YARA](https://github.com/VirusTotal/yara)** | 🔍 Malware Pattern Matching | The pattern-matching Swiss Army knife for malware researchers, threat hunters, and detection engineers. | [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers) |
+| **[Falco](https://github.com/falcosecurity/falco)** | ☸️ Cloud-Native Runtime Security | CNCF graduated runtime security engine detecting anomalous kernel, container, and Kubernetes activity in real time. | [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers) |
+| **[Zeek](https://github.com/zeek/zeek)** | 📡 Network Security Monitor | Powerful passive network traffic analyzer generating rich, structured security logs for threat hunting and forensics. | [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers) |
+| **[Graylog](https://github.com/Graylog2/graylog2-server)** | 📊 Log Management & SIEM | Centralized log management and security analytics platform for ingesting, parsing, and alerting on machine data. | [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers) |
+| **[Suricata](https://github.com/OISF/suricata)** | 🚨 Network IDS / IPS / NSM | High-performance network threat detection engine supporting IDS, IPS, NSM, and offline PCAP processing. | [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers) |
+| **[MISP](https://github.com/MISP/MISP)** | 🧠 Threat Intelligence Platform | Open-source threat intelligence sharing platform for collecting, correlating, and distributing IOCs and TTPs. | [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers) |
+| **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** | 🧅 Threat Hunting & NSM Suite | Turnkey Linux distribution for threat hunting, enterprise security monitoring, and log management. | [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers) |
+| **[Velociraptor](https://github.com/Velocidex/velociraptor)** | 🦖 Digital Forensics & IR (DFIR) | Advanced endpoint visibility, live forensic collection, and threat hunting platform using VQL. | [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers) |
+| **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** | 🪵 Windows Event Log Forensics | Rapidly search and hunt through Windows forensic artifacts (EVTX, MFT, Registry) using Sigma rules. | [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers) |
+| **[Hayabusa](https://github.com/Yamato-Security/hayabusa)** | ⚡ Sigma-Based EVTX Threat Hunter | Sigma-based threat hunting and fast forensics timeline generator for Windows Event Logs. | [![GitHub stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers) |
+| **[Shuffle](https://github.com/Shuffle/Shuffle)** | 🤖 Open-Source SOAR | General-purpose Security Orchestration, Automation, and Response (SOAR) platform for automating SOC playbooks. | [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers) |
+| **[OpenSearch Security Analytics](https://github.com/opensearch-project/security-analytics)** | 🔎 OpenSearch SIEM | Open-source SIEM and threat detection plugin for OpenSearch with built-in Sigma rule correlation. | [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers) |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-SIEM-Threat-Detection&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider **starring** ⭐ the repository, sharing it with your SecOps team, or joining our [Discord community](https://discord.gg/jc4xtF58Ve)!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to suggest new Cloud SIEM platforms, Detection-as-Code tools, or open-source threat detection repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, and market valuations are based on publicly available information and may change over time. Always verify current terms directly with the respective vendors.
