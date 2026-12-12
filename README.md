@@ -173,7 +173,14 @@ Below is a detailed comparison of commercial Cloud SIEM, UEBA, Security Data Lak
 
 ## 💖 Support
 
-If you find this curated list helpful, please consider **starring** ⭐ the repository, sharing it with your SecOps team, or joining our [Discord community](https://discord.gg/jc4xtF58Ve)!
+Thank you for visiting **Awesome Cloud SIEM & Threat Detection**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your SecOps, Detection Engineering, and Threat Hunting teams
+- 💬 Joining our [Discord community](https://discord.gg/jc4xtF58Ve)
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
